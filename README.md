@@ -6,14 +6,18 @@ I write about Bitcoin markets and liquidity on Korean exchanges. I also build to
 
 **Can a model cite the right date and still give the wrong price?** In a test with 12 Bitcoin questions, a small local model passed 4 checks reading a table directly and 10 when it could select Python tools. It still confused a transaction count with ETF flows. Both runs include the mistakes.
 
+[![The price lookup highlights January 12, 2024 at $42,817.43 on the eight-day Bitcoin chart.](docs/price-chart.jpg)](https://paulkim960.github.io/ai-research-analyst/?q=q03)
+
 [Compare the two runs](https://paulkim960.github.io/ai-research-analyst/?q=q03) · [Inspect the ETF error](https://paulkim960.github.io/ai-research-analyst/?q=q10) · [Reproduce the results](https://github.com/paulkim960/ai-research-analyst#replay-offline)
+
+<sub>Chart data from [Coin Metrics](https://github.com/paulkim960/ai-research-analyst#data-credit) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)</sub>
 
 ### More projects
 
-| Project | What to try |
+| [Coverage Review Queue](https://github.com/paulkim960/coverage-review-queue) | [Research Data Checks](https://github.com/paulkim960/research-data-checks) |
 | --- | --- |
-| [Coverage Review Queue](https://github.com/paulkim960/coverage-review-queue) | [Review nine clips](https://paulkim960.github.io/coverage-review-queue/) and see why the same set can yield six, seven, or eight placements. |
-| [Research Data Checks](https://github.com/paulkim960/research-data-checks) | Trace a missing minus sign that turns a $300,000 outflow into an inflow. |
+| [<img src="docs/press-desk.jpg" width="480" alt="Three rules yield six, eight or seven placements for the same nine clips.">](https://paulkim960.github.io/coverage-review-queue/) | [<img src="docs/check-log.jpg" width="480" alt="The CSV checker flags four issues in one file and none in the clean example.">](https://github.com/paulkim960/research-data-checks#readme) |
+| [Review nine clips](https://paulkim960.github.io/coverage-review-queue/) and see why the same set can yield six, seven, or eight placements. | [Trace a missing minus sign](https://github.com/paulkim960/research-data-checks#readme) that turns a $300,000 outflow into an inflow. |
 
 ### Case studies
 
