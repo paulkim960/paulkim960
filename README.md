@@ -2,22 +2,57 @@
 
 I write about Bitcoin markets and liquidity on Korean exchanges. I also build tools that help researchers check numbers, publish reports in two languages, and track how the press covers their work.
 
-### [AI Research Analyst](https://github.com/paulkim960/ai-research-analyst)
+### Six projects to try
 
-**Can a model cite the right date and still give the wrong price?** In a test with 12 Bitcoin questions, a small local model passed 4 checks reading a table directly and 10 when it could select Python tools. It still confused a transaction count with ETF flows. Both runs include the mistakes.
+<table>
+<tr>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/paulkim960/ai-document-review">AI Document Review</a></strong><br><br>
+  <a href="https://paulkim960.github.io/ai-document-review/"><img src="docs/clause-review.jpg" width="480" alt="Fee, payment term and permission changes highlighted across two drafts."></a><br>
+  <a href="https://paulkim960.github.io/ai-document-review/">Check a quote</a> · Compare five revised clauses and see what happens when a fee is misquoted.
+</td>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/paulkim960/ai-research-pipeline">AI Research Pipeline</a></strong><br><br>
+  <a href="https://paulkim960.github.io/ai-research-pipeline/"><img src="docs/briefing.jpg" width="480" alt="Four fictional feeds narrow from 12 headlines to three stories."></a><br>
+  <a href="https://paulkim960.github.io/ai-research-pipeline/">Build a Korean brief</a> · Adjust the score and publisher limit to recover a story that missed the cut.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/paulkim960/ai-research-analyst">AI Research Analyst</a></strong><br><br>
+  <a href="https://paulkim960.github.io/ai-research-analyst/?q=q03"><img src="docs/price-chart.jpg" width="480" alt="A January 12 lookup highlights the Bitcoin price at $42,817.43."></a><br>
+  <a href="https://paulkim960.github.io/ai-research-analyst/?q=q03">Compare two runs</a> · On 12 Bitcoin questions, a local model passed 4 checks directly and 10 with Python tools.
+</td>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/paulkim960/bitcoin-treasury-dashboard">Bitcoin Treasury Dashboard</a></strong><br><br>
+  <a href="https://paulkim960.github.io/bitcoin-treasury-dashboard/"><img src="docs/treasury.jpg" width="480" alt="Three fictional companies’ equity values relative to their Bitcoin holdings."></a><br>
+  <a href="https://paulkim960.github.io/bitcoin-treasury-dashboard/">Change the assumptions</a> · Move the Bitcoin price, exchange rate and share count to see when equity and BTC values match.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/paulkim960/coverage-review-queue">Coverage Review Queue</a></strong><br><br>
+  <a href="https://paulkim960.github.io/coverage-review-queue/"><img src="docs/press-desk.jpg" width="480" alt="The same nine clips yield six, eight or seven placements."></a><br>
+  <a href="https://paulkim960.github.io/coverage-review-queue/">Review nine clips</a> · Decide which updates and reprints count as separate placements.
+</td>
+<td width="50%" valign="top">
+  <strong><a href="https://github.com/paulkim960/research-data-checks">Research Data Checks</a></strong><br><br>
+  <a href="https://paulkim960.github.io/research-data-checks/"><img src="docs/check-log.jpg" width="480" alt="The CSV checker reports four issues in one file and none in the other."></a><br>
+  <a href="https://paulkim960.github.io/research-data-checks/">Inspect the report</a> · Trace the missing minus sign that turns a $300,000 outflow into an inflow.
+</td>
+</tr>
+</table>
 
-[![The price lookup highlights January 12, 2024 at $42,817.43 on the eight-day Bitcoin chart.](docs/price-chart.jpg)](https://paulkim960.github.io/ai-research-analyst/?q=q03)
+<sub>Bitcoin price chart from [Coin Metrics](https://github.com/paulkim960/ai-research-analyst#data-credit) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)</sub>
 
-[Compare the two runs](https://paulkim960.github.io/ai-research-analyst/?q=q03) · [Inspect the ETF error](https://paulkim960.github.io/ai-research-analyst/?q=q10) · [Reproduce the results](https://github.com/paulkim960/ai-research-analyst#replay-offline)
+<details>
+<summary>Why did the model still miss two Bitcoin questions?</summary>
 
-<sub>Chart data from [Coin Metrics](https://github.com/paulkim960/ai-research-analyst#data-credit) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)</sub>
+It returned the date of the price peak when asked for the price on the last day. It also confused a transaction count with ETF flows. Both mistakes are visible in the saved runs.
 
-### More projects
+[Inspect the date error](https://paulkim960.github.io/ai-research-analyst/?q=q09) · [Inspect the ETF error](https://paulkim960.github.io/ai-research-analyst/?q=q10) · [Reproduce the results](https://github.com/paulkim960/ai-research-analyst#replay-offline)
 
-| [Coverage Review Queue](https://github.com/paulkim960/coverage-review-queue) | [Research Data Checks](https://github.com/paulkim960/research-data-checks) |
-| --- | --- |
-| [<img src="docs/press-desk.jpg" width="480" alt="Three rules yield six, eight or seven placements for the same nine clips.">](https://paulkim960.github.io/coverage-review-queue/) | [<img src="docs/check-log.jpg" width="480" alt="The CSV checker flags four issues in one file and none in the clean example.">](https://github.com/paulkim960/research-data-checks#readme) |
-| [Review nine clips](https://paulkim960.github.io/coverage-review-queue/) and see why the same set can yield six, seven, or eight placements. | [Trace a missing minus sign](https://github.com/paulkim960/research-data-checks#readme) that turns a $300,000 outflow into an inflow. |
+</details>
 
 ### Case studies
 
@@ -32,6 +67,7 @@ I define the review criteria and use AI coding tools to implement and test them.
 
 - [What drove the Bitcoin sell-off?](https://research.bit-planet.kr/en/r/bitcoin-buying-support-gave-way-20261209) · December 2026
 - [Liquidity and trading costs on Korean exchanges](https://research.bit-planet.kr/en/r/korean-exchange-liquidity-lp-20261014) · October 2026
+- [AI Data Center Map of Korea](https://research.bit-planet.kr/en/r/ai-data-center-map-korea-20260917) · [한국 AI 데이터센터 지도](https://research.bit-planet.kr/r/ai-data-center-map-korea-20260917) · September 2026
 
 **Tools** · Python, JavaScript, llama.cpp, GitHub Pages
 

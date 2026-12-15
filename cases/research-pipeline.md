@@ -2,6 +2,8 @@
 
 I work on automating the first pass through research sources. That includes collecting news, grouping repeated stories and preparing short summaries. A useful briefing lets the reader trace a claim back to its source and see when the evidence runs out.
 
+The [headline selection demo](https://paulkim960.github.io/ai-research-pipeline/) shows a different failure earlier in the process. A story about power delays at an AI campus misses the briefing. Lower the minimum score to 55 and allow two stories per publisher to see it appear in the Korean edition.
+
 ## The right number in the wrong column
 
 In my [public Bitcoin experiment](https://paulkim960.github.io/ai-research-analyst/?q=q10), I asked for net ETF inflows on January 12, 2024. The [source table](https://github.com/paulkim960/ai-research-analyst/blob/main/source.json) covers only Bitcoin prices and transaction counts. The appropriate response is to withhold the figure.
